@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaShine · Lavadero Premium</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<link rel="shortcut_icon" href="data:image/png;base64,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" type="image/png">
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <span class="logo">AQUA<span>SHINE</span></span>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <div class="burger" id="burger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" onclick="closeMobile()">Inicio</a>
+  <a href="#servicios" onclick="closeMobile()">Servicios</a>
+  <a href="#nosotros" onclick="closeMobile()">Nosotros</a>
+  <a href="#contacto" onclick="closeMobile()">Contacto</a>
+</div>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Lavadero Premium · Desde 2010</p>
+    <h1 class="hero-title">
+      TU AUTO<br>
+      <em>merece lo mejor</em>
+      BRILLA
+    </h1>
+    <p class="hero-sub">Cuidamos cada detalle de tu vehículo con productos premium y manos expertas.</p>
+    <div class="hero-cta">
+      <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+      <a href="#contacto" class="btn btn-ghost">Contáctanos</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="reveal">
+    <p class="section-label">Lo que ofrecemos</p>
+    <h2 class="section-title">NUESTROS <em>servicios</em></h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="vehicle-toggle reveal">
+    <button class="toggle-btn active" id="btnAuto" onclick="switchVehicle('auto')">🚗 Automóviles</button>
+    <button class="toggle-btn" id="btnMoto" onclick="switchVehicle('moto')">🏍️ Motocicletas</button>
+  </div>
+
+  <!-- AUTOS -->
+  <div class="services-grid" id="gridAuto">
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75" alt="Lavado Express">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">⚡ Básico</p>
+        <h3 class="service-name">LAVADO EXPRESS</h3>
+        <p class="service-desc">Exterior completo con champú de alta espuma, enjuague a presión y secado con microfibra premium. Ideal para mantenimiento diario.</p>
+        <div class="service-price">Desde $15.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://limpiezaexperta.com/wp-content/uploads/2025/11/Lavado-interior-de-vehiculos-en-Bucaramanga-%E2%80%93-Detalle-profesional-01-1024x671.jpg">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">⭐ Popular</p>
+        <h3 class="service-name">LAVADO COMPLETO</h3>
+        <p class="service-desc">Exterior + interior: aspirado, limpieza de tapicería, tablero y vidrios, ambientador y brillado de llantas con espuma.</p>
+        <div class="service-price">Desde $35.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=600&q=75" alt="Detallado Premium">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">💎 Premium</p>
+        <h3 class="service-name">DETALLADO PREMIUM</h3>
+        <p class="service-desc">Pulido de pintura, cera protectora, descontaminación de carrocería, ozono interior y acondicionamiento de plásticos y cuero.</p>
+        <div class="service-price">Desde $120.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=75" alt="Motor y Chasis">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">🔧 Especializado</p>
+        <h3 class="service-name">MOTOR & CHASIS</h3>
+        <p class="service-desc">Limpieza del compartimiento del motor con desengrasante biodegradable. Lavado de chasis y zona baja con presión de agua caliente.</p>
+        <div class="service-price">Desde $55.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=75" alt="Nano Cerámica">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">🏆 Elite</p>
+        <h3 class="service-name">NANO CERÁMICA</h3>
+        <p class="service-desc">Recubrimiento cerámico de protección de larga duración. Hidrofóbico, anti-arañazos y brillo espejo por hasta 2 años.</p>
+        <div class="service-price">Desde $350.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://deluxeclean.co/wp-content/uploads/2020/05/lavado-cogineria-slider-1024x576.jpg" alt="Tapizado y Ozono">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">🌿 Salud</p>
+        <h3 class="service-name">TAPIZADO + OZONO</h3>
+        <p class="service-desc">Lavado profundo de tapetes y tapicería con extracción de líquidos. Tratamiento de ozono para eliminar bacterias y malos olores.</p>
+        <div class="service-price">Desde $80.000 <span>COP</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MOTOS -->
+  <div class="services-grid vehicles-hidden" id="gridMoto">
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600&q=75" alt="Lavado Moto Express">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">⚡ Básico</p>
+        <h3 class="service-name">LAVADO EXPRESS MOTO</h3>
+        <p class="service-desc">Lavado exterior completo a presión, limpieza de carrocería, llantas y cadena. Secado manual con paño de microfibra.</p>
+        <div class="service-price">Desde $10.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2abDXc_YDqC4bpov9Fv8R8jNOB_9KAUpiFQ&s" alt="Lavado Completo Moto">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">⭐ Popular</p>
+        <h3 class="service-name">LAVADO COMPLETO MOTO</h3>
+        <p class="service-desc">Exterior + limpieza de motor, cadena con desengrasante, brillado de llanta, pulido de plásticos y espejo retrovisor.</p>
+        <div class="service-price">Desde $22.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?w=600&q=75" alt="Detallado Moto">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">💎 Premium</p>
+        <h3 class="service-name">DETALLADO MOTO</h3>
+        <p class="service-desc">Pulido de tanque y carenados, lubricación de cadena, limpieza profunda de motor con compresor y tratamiento antioxidante.</p>
+        <div class="service-price">Desde $55.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=600&q=75" alt="Desengrasado Motor Moto">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">🔧 Especializado</p>
+        <h3 class="service-name">DESENGRASADO DE MOTOR</h3>
+        <p class="service-desc">Aplicación de desengrasante de alta penetración, lavado a presión controlada del bloque y limpieza de cabezas y escapé.</p>
+        <div class="service-price">Desde $30.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=600&q=75" alt="Pulido Llantas">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">✨ Extra</p>
+        <h3 class="service-name">PULIDO DE LLANTAS</h3>
+        <p class="service-desc">Limpieza con cepillo especializado, aplicación de brillador de caucho y protector UV para llantas que dura semanas.</p>
+        <div class="service-price">Desde $15.000 <span>COP</span></div>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-img-wrap">
+        <img class="service-img" src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=600&q=75" alt="Cera Protectora">
+      </div>
+      <div class="service-body">
+        <p class="service-tag">🏆 Elite</p>
+        <h3 class="service-name">CERA PROTECTORA MOTO</h3>
+        <p class="service-desc">Aplicación de cera carnauba en carrocería y carenados, protección UV y brillado espejo que resiste el polvo y la lluvia.</p>
+        <div class="service-price">Desde $40.000 <span>COP</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="nosotros">
+  <div class="about-img-wrap reveal-left">
+    <img class="about-img"
+      src="https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?w=800&q=80"
+      alt="Nuestro equipo">
+  </div>
+  <div class="about-text reveal-right">
+    <p class="section-label">Quiénes somos</p>
+    <h2 class="section-title">PASIÓN POR <em>cada detalle</em></h2>
+    <div class="divider"></div>
+    <p class="about-lead">"No solo lavamos carros, restauramos el orgullo de quien maneja."</p>
+    <p class="about-body">En AquaShine llevamos más de 14 años ofreciendo servicios de lavado y detallado automotriz con los más altos estándares de calidad. Nacimos con la convicción de que cada vehículo merece un cuidado especial, y esa filosofía guía cada servicio que prestamos.</p>
+    <p class="about-body">Contamos con un equipo de profesionales certificados, equipos de última tecnología y productos ecológicos que cuidan tu auto y el medioambiente. Tu satisfacción es nuestra misión.</p>
+
+    <div class="stats-row">
+      <div class="stat">
+        <div class="stat-num">14+</div>
+        <div class="stat-lbl">Años de experiencia</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">8K+</div>
+        <div class="stat-lbl">Clientes atendidos</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">12</div>
+        <div class="stat-lbl">Servicios disponibles</div>
+      </div>
+    </div>
+
+    <div class="carta-wrap">
+      <p class="carta-text">
+        Cada vehículo que entra a nuestro lavadero recibe el mismo nivel de atención: el de un automóvil de colección. Nuestro equipo no solo ejecuta un servicio, vive la cultura automotriz. Es un placer devolverte tu carro como si saliera de sala de exhibición.
+      </p>
+      <div class="carta-firma">
+        <div>
+          <div class="firma-name">Carlos Mendoza</div>
+          <div class="firma-role">Fundador & Director</div>
+        </div>
+        <div class="firma-line"></div>
+        <div style="font-size:1.5rem"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACTO -->
+<footer>
+  <div id="contacto">
+    <div class="footer-top reveal">
+
+      <div class="footer-brand">
+        <span class="logo">AQUA<span>SHINE</span></span>
+        <p class="footer-tagline">El lavadero premium donde tu vehículo recibe el trato que merece. Calidad, confianza y brillo garantizados.</p>
+        <div class="social-row">
+          <a class="social-btn" href="#" title="Instagram" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a class="social-btn" href="#" title="Facebook" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a class="social-btn" href="#" title="WhatsApp" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+          <a class="social-btn" href="#" title="TikTok" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.28 6.28 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.73a4.85 4.85 0 0 1-1.01-.04z"/></svg>
+          </a>
+          <a class="social-btn" href="#" title="YouTube" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.41 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon fill="currentColor" stroke="none" points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-title">NAVEGACIÓN</p>
+        <ul class="footer-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Sobre nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">SERVICIOS</p>
+        <ul class="footer-links">
+          <li><a href="#servicios">Lavado Express</a></li>
+          <li><a href="#servicios">Lavado Completo</a></li>
+          <li><a href="#servicios">Detallado Premium</a></li>
+          <li><a href="#servicios">Nano Cerámica</a></li>
+          <li><a href="#servicios">Motos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">CONTACTO</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <span class="contact-txt">Calle 45 # 12-30, Bogotá, Colombia</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <span class="contact-txt">+57 300 123 4567</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <span class="contact-txt">hola@aquashine.co</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕗</span>
+            <span class="contact-txt">Lun – Sáb: 7:00 am – 6:00 pm<br>Dom: 8:00 am – 2:00 pm</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 <a href="#">AquaShine</a>. Todos los derechos reservados.</p>
+      <p class="footer-copy" style="color: var(--border)">Hecho con ❤️ para quienes aman sus vehículos</p>
+    </div>
+  </div>
+</footer>
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float" id="waFloat">
+  <span class="wa-label">¡Escríbenos!</span>
+  <a class="wa-btn"
+     href="https://wa.me/573001234567?text=Hola%20AquaShine%2C%20quiero%20información%20sobre%20sus%20servicios%20de%20lavado%20🚗"
+     target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+<script>
+  // NAV + WhatsApp scroll
+  const navbar = document.getElementById('navbar');
+  const waFloat = document.getElementById('waFloat');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+    waFloat.classList.toggle('visible', window.scrollY > 300);
+  });
+ 
+  // Hero parallax (scroll-driven)
+  const heroBg = document.getElementById('heroBg');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const vh = window.innerHeight;
+    if (scrolled < vh) {
+      const progress = scrolled / vh;
+      heroBg.style.transform = `scale(${1 + progress * 0.12}) translateY(${progress * 30}px)`;
+      heroBg.style.filter = `brightness(${0.75 + progress * 0.1}) blur(${progress * 3}px)`;
+    }
+  });
+ 
+  // Burger menu
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobile() {
+    burger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+ 
+  // Vehicle toggle
+  function switchVehicle(type) {
+    const gridAuto = document.getElementById('gridAuto');
+    const gridMoto = document.getElementById('gridMoto');
+    const btnAuto = document.getElementById('btnAuto');
+    const btnMoto = document.getElementById('btnMoto');
+ 
+    if (type === 'auto') {
+      gridAuto.classList.remove('vehicles-hidden');
+      gridMoto.classList.add('vehicles-hidden');
+      btnAuto.classList.add('active');
+      btnMoto.classList.remove('active');
+    } else {
+      gridMoto.classList.remove('vehicles-hidden');
+      gridAuto.classList.add('vehicles-hidden');
+      btnMoto.classList.add('active');
+      btnAuto.classList.remove('active');
+    }
+    // trigger reveal for newly shown cards
+    setTimeout(triggerReveal, 50);
+  }
+ 
+  // Reveal on scroll
+  function triggerReveal() {
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 80) {
+        el.classList.add('visible');
+      }
+    });
+  }
+  window.addEventListener('scroll', triggerReveal);
+  triggerReveal();
+</script>
+</body>
+</html>
